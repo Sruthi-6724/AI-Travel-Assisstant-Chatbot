@@ -1,4 +1,4 @@
-# Yatra: AI Travel Assistant
+# Nomadly: AI Travel Assistant
 
 An agentic AI travel assistant. Tell it where you want to go, and it checks the weather, finds places on a map, explains the history of landmarks, estimates budgets, suggests hotels, splits trip expenses, and walks you through a (simulated) booking.
 
