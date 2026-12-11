@@ -1,0 +1,31 @@
+{
+  "cost_rates": {
+    "budget":   {"stay": 600,  "food": 400,  "transport": 300,  "activities": 200},
+    "standard": {"stay": 1500, "food": 800,  "transport": 500,  "activities": 400},
+    "luxury":   {"stay": 4500, "food": 2000, "transport": 1200, "activities": 800}
+  },
+  "city_factor": {
+    "hampi": 0.9, "goa": 1.25, "hyderabad": 1.0, "jaipur": 1.0, "kochi": 1.05
+  },
+  "hotels": [
+    {"city": "Hampi", "name": "Tungabhadra View Inn", "type": "budget", "price_per_night": 900, "rating": 4.0, "amenities": ["wifi", "breakfast"]},
+    {"city": "Hampi", "name": "Boulder Garden Resort", "type": "standard", "price_per_night": 1800, "rating": 4.3, "amenities": ["wifi", "pool", "breakfast"]},
+    {"city": "Hampi", "name": "Royal Ruins Retreat", "type": "luxury", "price_per_night": 4200, "rating": 4.6, "amenities": ["wifi", "pool", "spa", "restaurant"]},
+
+    {"city": "Goa", "name": "Palm Shore Hostel", "type": "budget", "price_per_night": 1000, "rating": 4.1, "amenities": ["wifi", "beach access"]},
+    {"city": "Goa", "name": "Sunset Bay Hotel", "type": "standard", "price_per_night": 2800, "rating": 4.2, "amenities": ["wifi", "pool", "breakfast"]},
+    {"city": "Goa", "name": "Coral Crest Resort", "type": "luxury", "price_per_night": 7500, "rating": 4.7, "amenities": ["wifi", "pool", "spa", "private beach"]},
+
+    {"city": "Hyderabad", "name": "Charminar Stay", "type": "budget", "price_per_night": 1100, "rating": 3.9, "amenities": ["wifi", "ac"]},
+    {"city": "Hyderabad", "name": "Pearl City Hotel", "type": "standard", "price_per_night": 2600, "rating": 4.2, "amenities": ["wifi", "breakfast", "gym"]},
+    {"city": "Hyderabad", "name": "Nizam Grand Palace", "type": "luxury", "price_per_night": 8000, "rating": 4.8, "amenities": ["wifi", "pool", "spa", "restaurant"]},
+
+    {"city": "Jaipur", "name": "Pink Lane Guesthouse", "type": "budget", "price_per_night": 1000, "rating": 4.0, "amenities": ["wifi", "breakfast"]},
+    {"city": "Jaipur", "name": "Haveli Courtyard Hotel", "type": "standard", "price_per_night": 2400, "rating": 4.4, "amenities": ["wifi", "pool", "breakfast"]},
+    {"city": "Jaipur", "name": "Amber Crown Palace", "type": "luxury", "price_per_night": 9000, "rating": 4.8, "amenities": ["wifi", "pool", "spa", "restaurant"]},
+
+    {"city": "Kochi", "name": "Fort Lane Homestay", "type": "budget", "price_per_night": 950, "rating": 4.2, "amenities": ["wifi", "breakfast"]},
+    {"city": "Kochi", "name": "Backwater Breeze Hotel", "type": "standard", "price_per_night": 2500, "rating": 4.3, "amenities": ["wifi", "pool", "breakfast"]},
+    {"city": "Kochi", "name": "Spice Harbour Resort", "type": "luxury", "price_per_night": 7000, "rating": 4.6, "amenities": ["wifi", "pool", "spa", "restaurant"]}
+  ]
+}

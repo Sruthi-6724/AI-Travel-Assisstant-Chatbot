@@ -1,0 +1,16 @@
+# secrets
+.env
+.streamlit/secrets.toml
+firebase-key.json
+*serviceAccount*.json
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+
+# editor / OS
+.vscode/
+.DS_Store
